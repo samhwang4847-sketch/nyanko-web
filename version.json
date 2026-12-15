@@ -1,5 +1,5 @@
 {
- "v": 2026112617,
+ "v": 2026112618,
  "ui_min": 2,
  "files": [
   "data.json",
@@ -19,6 +19,7 @@
   "img/e1.webp",
   "img/e2.webp",
   "img/e3.webp",
+  "img/it.webp",
   "img/wall.svg",
   "fonts/pretendard.woff2",
   "ui.bin"
